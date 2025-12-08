@@ -3,9 +3,10 @@ import StreetView from "./components/StreetView/StreetView";
 
 export default function App() {
   return (
-    <div>
-      <h1>東京タワーのstreetview</h1>
-    <StreetView lat={35.6586} lng={139.7454} />
+    <div style={{ width: "100%", maxWidth: "800px", margin: "0 auto" }}>
+      <h1 style={{ marginBottom: "20px" }}>Geo-Quiz-japan</h1>
+      <StreetView lat={34.687315} lng={135.52593} />
     </div>
   );
 }
+

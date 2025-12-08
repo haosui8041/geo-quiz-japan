@@ -30,6 +30,7 @@ export default function StreetView({ lat, lng }: StreetViewProps) {
         width: "100%",
         height: "500px",
         borderRadius: "8px",
+        display: "block",
       }}
     />
   );
